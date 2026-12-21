@@ -1,4 +1,5 @@
 #include "BST.h"
+#include <cstddef>
 #include <vector>
 #ifndef CLEARNODES
 #define CLEARNODES

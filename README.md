@@ -40,9 +40,9 @@ make clean  # remove built artifacts
 
 Verified with a clean `make` on x86-64 Linux at consolidation time:
 
-- `Binary_Search_Tree` — fails to compile: `NULL` used without `<cstddef>`/`<stddef.h>` in `BST.cpp`.
+  - `Binary_Search_Tree` — fixed: added `#include <cstddef>` for `NULL`.
 - `floating_point_converter` — Assembly targets ARM (`armv6`); does not assemble on x86-64.
-- `spamFilter` — Makefile references a missing `util.o`; does not link as-is.
+  - `spamFilter` — fixed: reconstructed missing `util.c`.
 
 All other projects build cleanly. The original standalone repositories are unchanged;
 this repo is a consolidation only.

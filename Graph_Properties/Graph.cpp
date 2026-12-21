@@ -161,7 +161,7 @@ vector<vector<string>> Graph::connected_components(double const & threshold) {
 
 double Graph::smallest_connecting_threshold(string const & start_label, string const & end_label) {
     // TODO
-    double sc_threshold;
+    double sc_threshold = 0.0;
 
     return sc_threshold;
 }
