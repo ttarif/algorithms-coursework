@@ -1,0 +1,14 @@
+# swap_by_reference
+
+Swapping values by reference (pointer-based swap), with tests.
+
+Consolidated from the original 2021 course repository of the same name.
+
+## Build & run
+
+```sh
+make
+make clean  # remove built artifacts
+```
+
+See the `Makefile` for the exact targets produced by `make`.

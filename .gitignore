@@ -1,0 +1,23 @@
+*.o
+*.a
+*.so
+# built test/program binaries
+BinaryTreeTest
+BSTTest
+SuccessorTest
+BWTTest
+GraphTest
+SuffixArrayTest
+BloomFilterTest
+CountMinSketchTest
+QueueTest
+SetTest
+FastSagaTest
+SwapTest
+compress
+uncompress
+refcompress
+refuncompress
+fpdec
+spamFilter
+allcaps

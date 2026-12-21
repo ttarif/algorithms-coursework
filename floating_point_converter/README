@@ -1,0 +1,86 @@
+/*
+ * Filename: README
+ * Author: Tarek Tarif
+ * Userid: cs30s120bv
+ * Date: 7/30/2020
+ * Sources of help: Lecture Notes, Discussion Section,
+                    Piazza Posts, README tutorial.
+ */
+
+Description
+-----------
+This program takes an input of a single-precision IEEE-754 floating point 
+hexadecimal number, extracts and prints the following parts of that number:
+Sign bit, Exponent, Mantissa. 
+
+How to compile
+--------------
+To compile this program, simply navigate to the directory containing the source
+file. Then compile the program using the given Makefile by typing into the
+terminal, "make". This command will compile the necessary files for the program
+in the order necessary and creates the executable file fpdec. 
+
+How to run
+----------
+After compiling the program, we use the name of the executable proceeded by ./,
+to run the program. The executable requires a single input argument, the 
+hexadecimal value the program requires to extract the necessary information.
+
+For example:
+
+cs30s120bv@pi-cluster-001:pa3$ ./fpdec 0x41260000
+
+Normal output
+-------------
+Normal output is printed to stdout.  An example of normal output would be
+the following:
+
+cs30s120bv@pi-cluster-001:pa3$ ./fpdec 0x4126000
+Sign Bit: 0
+Unbiased Exponent: 3
+Mantissa: a60000
+cs30s120bv@pi-cluster-001:pa3$
+
+Abnormal output
+---------------
+The only abnormal output would occur when an invalid number of arguments is
+passed through. 
+
+cs30s120bv@pi-cluster-001:pa3$ ./fpdec
+Incorrect number of arguments.
+
+Usage ./fpdec {hexString}
+
+cs30s120bv@pi-cluster-001:pa3$
+
+Testing
+-------
+
+The program was tested using the header file test.h and some rules from the
+Makefile to implement the unit testing files created, testparseNum and 
+testextractParts, to test the functionality of the assembly files parseNum and
+extractParts. Specifically the tester, testparseNum, was tested using various 
+inputs that it parses the floating point number from a string into an unsigned
+long correctly. While the test executable, testextractParts, was tested by 
+examining the extracted values of the Sign bit, Exponent, and Mantissa with the
+actual value to determine whether the program executes correctly.
+An example of these tests are:
+
+README Questions
+----------------
+
+1.) Your friend is stressed and asks you for your CSE 30 PA code. How do you 
+    convince them to act with integrity?
+
+		I convince my friend to act with academic integrity by explaining the 
+		consequences of their actions if they decide to follow this route. I would 
+		suggest to review the material they are struggling on or ask what they are 
+		struggling	on and try to advise him to sources that will help combat his 
+		problem such as Piazza, the textbook, or lecture notes.
+
+2.) We strongly encourage everyone in the class to voice your opinion on the 
+    class and the instruction team on CAPE, whether they are positive or 
+		negative. Please fill out your CAPE response for this class. Once you've 
+		done so, put the following as your answer for this question.
+		
+		I have filled out my CAPE response.

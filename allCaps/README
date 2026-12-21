@@ -1,0 +1,90 @@
+/*
+ * Filename: README
+ * Author: Tarek Tarif
+ * Userid: cs30s120bv
+ * Date: 7/21/2020
+ * Sources of help: Lecture Notes, Discussion Section,
+                    Piazza Posts, README tutorial.
+ */
+
+Description
+-----------
+The source file reads a pre-defined string from the file allcaps.s and finds any
+lower case characters and changes them to upper case characters and prints the
+ensuing result. 
+
+How to compile
+--------------
+To compile this program, simply navigate to the directory containing the source
+file. Then compile the program using the command $ gcc -g -o allcaps allcaps.s
+The flag -g allows for debugging, while the -o flag names the executable 
+argument.
+
+How to run
+----------
+After compiling the program, we use the name of the executable proceeded by ./,
+to run the program. The executable requires no flags or input files.
+
+For example:
+
+cs30s120bv@pi-cluster-001:pa2$ ./allcaps
+
+Normal output
+-------------
+Normal output is printed to stdout.  An example of normal output would be
+the following:
+
+cs30s120bv@pi-cluster-001:pa2$ ./allcaps
+mesg: HELLO WORLD 
+cs30s120bv@pi-cluster-001:pa1$
+
+Abnormal output
+---------------
+For this specific program, there should not exist any abnormal output. However, 
+if there is an issue with the code; a string is printed with lower case chars,
+then this would be considered an abnormal output.
+
+cs30s120bv@pi-cluster-001:pa2$ ./allcaps
+mesg: Hello World
+cs30s120bv@pi-cluster-001:pa1$
+
+Testing
+-------
+
+The program was tested using various defined strings inside the allcaps.s file.
+Each string was slightly different: One string with all Lower/Upper Case; One
+with a mix of both, and one with special characters as well. When the program 
+returns the correct output, the string with capitalized letters, the program is
+functioning properly. The test inputs consisted of various types of strings.
+
+Questions
+---------
+
+C Question:
+
+5.) Assume you have the following C code:
+        long nums[] = {1, 7, 13, 18};
+What is another way to store the value at the second index of nums into a long 
+x other than with long x = nums[2] (Hint: think about pointer manipulation)?
+
+  Another way to do this is: long x = *(nums + 2);
+
+Terminal Question:
+
+6.) In a terminal, from your pa2 directory, what single-line command 
+(or chain of commands) would print exactly one number that indicates the number
+of files in the current directory (doesn't need to count files in 
+subdirectories) and do nothing else?
+
+  ls -1 | wc -l
+
+Academic Integrity Question:
+
+7.) What would you do to ensure integrity if you find out a major logical issue
+with the code while the deadline is in several hours?
+
+  To ensure integrity, I would try to find a solution to my logical issue from
+  looking at my code. If this fails, I will turn to Piazza to see if anyone had
+  a similar issue. If this also fails and I am not able to finish my code before
+  the deadline, I will use a slip day to allow myself extra time to iron out any
+  issues with my code.
